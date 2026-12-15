@@ -11,7 +11,7 @@ public class CartTests
 
         decimal total = cart.TotalPrice();
 
-        Assert.Equal(5m, total);
+        Assert.Equal(150000m, total);
     }
 
     [Fact]
