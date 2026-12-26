@@ -17,7 +17,7 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v4
       with:
-        dotnet-version: '8.0.x'   # поменяй на версию своего проекта
+        dotnet-version: '9.0.312'
 
     - name: Install dependencies
       run: dotnet restore
